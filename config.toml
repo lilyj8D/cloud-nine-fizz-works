@@ -1,0 +1,15 @@
+[server]
+# Serve only on this laptop, not the local network.
+address = "localhost"
+port = 8501
+headless = false
+
+[client]
+# Hide the Deploy button and developer menu for clean recordings.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#0f9d8a"
